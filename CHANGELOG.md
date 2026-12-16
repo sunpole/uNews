@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — 2026-12-17
+
+### Safety / cost
+
+- lowered publishing batch limit `UNEWS_MAX_POSTS_PER_RUN` from 20 to 10 so one run stays shorter and below the owner's daily Actions cost guideline;
+- documented honest Actions cost calculation and limits in `docs/QUEUE_ARCHITECTURE.md`.
+
 ## 0.3.15 — 2026-09-04
 
 ### Added
