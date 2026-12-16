@@ -151,6 +151,7 @@
     "sunpole/udream|main|news/2026-07-22-udream-v23-8-7-playwright-screenshots.md",
     "sunpole/udream|main|news/2026-07-22-udream-v23-8-8-data-provenance.md",
     "sunpole/udream|main|news/2026-07-23-udream-v23-8-10-data-quality-audit.md",
+    "sunpole/udream|main|news/2026-07-23-udream-v23-8-11-two-book-architecture.md",
     "sunpole/udream|main|news/2026-07-23-udream-v23-8-9-dataset-registry.md"
   ],
   "details": {
@@ -1806,6 +1807,18 @@
       "project": "uChurch",
       "series": "uchurch",
       "type": "patch"
+    },
+    "sunpole/udream|main|news/2026-07-23-udream-v23-8-11-two-book-architecture.md": {
+      "method": "sendPhoto",
+      "message_ids": [
+        159
+      ],
+      "post_url": "https://t.me/uNewsLog/159",
+      "queued_at": "2026-07-23T08:15:00.000Z",
+      "published_at": "2026-12-16T22:32:19.980Z",
+      "project": "uDream",
+      "series": "udream",
+      "type": "documentation"
     }
   }
 }
