@@ -10,7 +10,7 @@ Codex официально использует `AGENTS.md` как файл с �
 Создай файл:
 
 ```text
-C:\!CODE_CLUB\new 2026\004_uNews\AGENTS.md
+C:\!CODE_CLUB\2026\004_uNews\AGENTS.md
 ```
 
 И вставь туда это:
