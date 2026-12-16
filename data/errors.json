@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-10-07T12:23:31.878Z",
+  "updated_at": "2026-12-16T22:36:37.777Z",
   "errors": [
     {
       "project": "sunpole/stilist",
@@ -16,14 +16,6 @@
       "version": "0.7.1",
       "errors": [
         "Project series \"ufont\" has no registered intro post. Publish type: intro first; future updates must link back to it."
-      ]
-    },
-    {
-      "project": "sunpole/udream",
-      "key": "sunpole/udream|main|news/2026-07-23-udream-v23-8-11-two-book-architecture.md",
-      "version": "23.8.11",
-      "errors": [
-        "Patchnote policy failed for sunpole/udream|main|news/2026-07-23-udream-v23-8-11-two-book-architecture.md:\n- Unsupported type: architecture"
       ]
     }
   ]
