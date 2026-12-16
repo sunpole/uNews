@@ -156,7 +156,8 @@
     "sunpole/udream|main|news/2026-07-29-udream-v23-8-12-second-book-evidence.md",
     "sunpole/udream|main|news/2026-12-17-udream-v23-8-13-checkpoint-archive.md",
     "sunpole/udream|main|news/2026-12-17-udream-v23-8-14-second-book-pilot.md",
-    "sunpole/udream|main|news/2026-12-17-udream-v23-8-15-second-book-source-rights.md"
+    "sunpole/udream|main|news/2026-12-17-udream-v23-8-15-second-book-source-rights.md",
+    "sunpole/udream|main|news/2026-12-17-udream-v23-8-16-second-book-candidate-dataset.md"
   ],
   "details": {
     "sunpole/uSugar|main|news/2026-06-21-usugar-v1-4-4-open-work-unews.md": {
@@ -1868,6 +1869,18 @@
       "post_url": "https://t.me/uNewsLog/163",
       "queued_at": "2026-12-16T22:24:10.000Z",
       "published_at": "2026-12-16T22:36:35.890Z",
+      "project": "uDream",
+      "series": "udream",
+      "type": "documentation"
+    },
+    "sunpole/udream|main|news/2026-12-17-udream-v23-8-16-second-book-candidate-dataset.md": {
+      "method": "sendPhoto",
+      "message_ids": [
+        164
+      ],
+      "post_url": "https://t.me/uNewsLog/164",
+      "queued_at": "2026-12-16T22:50:20.000Z",
+      "published_at": "2026-12-16T22:52:36.015Z",
       "project": "uDream",
       "series": "udream",
       "type": "documentation"
