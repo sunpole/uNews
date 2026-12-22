@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T22:36:37.777Z",
+  "updated_at": "2026-12-22T02:03:09.614Z",
   "errors": [
+    {
+      "project": "sunpole/SOVET",
+      "key": "sunpole/SOVET|main|news/2026-12-22-sovet-v1-0-0-baseline.md",
+      "version": "1.0.0",
+      "errors": [
+        "Project series \"sovet\" has no registered intro post. Publish type: intro first; future updates must link back to it."
+      ]
+    },
     {
       "project": "sunpole/stilist",
       "key": "sunpole/stilist|main|news/2026-09-18-stilist-0.7.2-portfolio-intake.md",
